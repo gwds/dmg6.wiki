@@ -1,1 +1,1 @@
-Welcome to the dmg6 wiki!
+Share the merit, let others suck it for you.
