@@ -1,1 +1,0 @@
-make others learner for you
