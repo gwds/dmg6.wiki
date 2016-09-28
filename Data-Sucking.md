@@ -1,1 +1,0 @@
-Suck the merit out of it
